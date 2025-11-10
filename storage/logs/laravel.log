@@ -1,0 +1,332 @@
+[2025-11-10 07:49:46] local.ERROR: syntax error, unexpected token "{", expecting "function" {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): syntax error, unexpected token \"{\", expecting \"function\" at /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/User.php:22)
+[stacktrace]
+#0 {main}
+"} 
+[2025-11-10 05:09:36] local.ERROR: Command "make:category.php" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"make:category.php\" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view at /srv/users/hyrxhzey/tbndphj-m2/vendor/symfony/console/Application.php:740)
+[stacktrace]
+#0 /srv/users/hyrxhzey/tbndphj-m2/vendor/symfony/console/Application.php(298): Symfony\\Component\\Console\\Application->find()
+#1 /srv/users/hyrxhzey/tbndphj-m2/vendor/symfony/console/Application.php(195): Symfony\\Component\\Console\\Application->doRun()
+#2 /srv/users/hyrxhzey/tbndphj-m2/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(197): Symfony\\Component\\Console\\Application->run()
+#3 /srv/users/hyrxhzey/tbndphj-m2/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate\\Foundation\\Console\\Kernel->handle()
+#4 /srv/users/hyrxhzey/tbndphj-m2/artisan(16): Illuminate\\Foundation\\Application->handleCommand()
+#5 {main}
+"} 
+[2025-11-10 08:13:24] local.ERROR: Uncaught Error: Class "App\Models\Model" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:4
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Models\\Appl...')
+#3 Command line code(1): class_exists('App\\Models\\Appl...')
+#4 [internal function]: {closure}('App\\Models\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\Model\" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:4
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\\Autoload\\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\\Autoload\\ClassLoader->loadClass('App\\\\Models\\\\Appl...')
+#3 Command line code(1): class_exists('App\\\\Models\\\\Appl...')
+#4 [internal function]: {closure}('App\\\\Models\\\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown at /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:4)
+[stacktrace]
+#0 {main}
+"} 
+[2025-11-10 08:14:00] local.ERROR: Uncaught Error: Class "App\Models\Model" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Models\\Appl...')
+#3 Command line code(1): class_exists('App\\Models\\Appl...')
+#4 [internal function]: {closure}('App\\Models\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\Model\" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\\Autoload\\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\\Autoload\\ClassLoader->loadClass('App\\\\Models\\\\Appl...')
+#3 Command line code(1): class_exists('App\\\\Models\\\\Appl...')
+#4 [internal function]: {closure}('App\\\\Models\\\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown at /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6)
+[stacktrace]
+#0 {main}
+"} 
+[2025-11-10 08:15:19] local.ERROR: Uncaught Error: Class "App\Models\Model" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Models\\Appl...')
+#3 Command line code(1): class_exists('App\\Models\\Appl...')
+#4 [internal function]: {closure}('App\\Models\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\Model\" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\\Autoload\\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\\Autoload\\ClassLoader->loadClass('App\\\\Models\\\\Appl...')
+#3 Command line code(1): class_exists('App\\\\Models\\\\Appl...')
+#4 [internal function]: {closure}('App\\\\Models\\\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown at /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6)
+[stacktrace]
+#0 {main}
+"} 
+[2025-11-10 08:16:02] local.ERROR: Uncaught Error: Class "App\Models\Model" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Models\\Appl...')
+#3 Command line code(1): class_exists('App\\Models\\Appl...')
+#4 [internal function]: {closure}('App\\Models\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\Model\" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\\Autoload\\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\\Autoload\\ClassLoader->loadClass('App\\\\Models\\\\Appl...')
+#3 Command line code(1): class_exists('App\\\\Models\\\\Appl...')
+#4 [internal function]: {closure}('App\\\\Models\\\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown at /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6)
+[stacktrace]
+#0 {main}
+"} 
+[2025-11-10 08:17:15] local.ERROR: Uncaught Error: Class "App\Models\Model" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Models\\Appl...')
+#3 Command line code(1): class_exists('App\\Models\\Appl...')
+#4 [internal function]: {closure}('App\\Models\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\Model\" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\\Autoload\\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\\Autoload\\ClassLoader->loadClass('App\\\\Models\\\\Appl...')
+#3 Command line code(1): class_exists('App\\\\Models\\\\Appl...')
+#4 [internal function]: {closure}('App\\\\Models\\\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown at /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6)
+[stacktrace]
+#0 {main}
+"} 
+[2025-11-10 08:18:16] local.ERROR: Uncaught Error: Class "App\Models\Model" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Models\\Appl...')
+#3 Command line code(1): class_exists('App\\Models\\Appl...')
+#4 [internal function]: {closure}('App\\Models\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\Model\" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\\Autoload\\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\\Autoload\\ClassLoader->loadClass('App\\\\Models\\\\Appl...')
+#3 Command line code(1): class_exists('App\\\\Models\\\\Appl...')
+#4 [internal function]: {closure}('App\\\\Models\\\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown at /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6)
+[stacktrace]
+#0 {main}
+"} 
+[2025-11-10 08:18:59] local.ERROR: Uncaught Error: Class "App\Models\Model" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\Autoload\ClassLoader->loadClass('App\\Models\\Appl...')
+#3 Command line code(1): class_exists('App\\Models\\Appl...')
+#4 [internal function]: {closure}('App\\Models\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown {"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Uncaught Error: Class \"App\\Models\\Model\" not found in /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6
+Stack trace:
+#0 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(576): include()
+#1 /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/vendor/composer/ClassLoader.php(427): Composer\\Autoload\\{closure}('/run/user/1000/...')
+#2 [internal function]: Composer\\Autoload\\ClassLoader->loadClass('App\\\\Models\\\\Appl...')
+#3 Command line code(1): class_exists('App\\\\Models\\\\Appl...')
+#4 [internal function]: {closure}('App\\\\Models\\\\Appl...')
+#5 Command line code(1): array_filter(Array, Object(Closure))
+#6 {main}
+  thrown at /run/user/1000/gvfs/smb-share:domain=WORKGROUP,server=prof.ru,share=hyrxhzey,user=hyrxhzey/tbndphj-m2/app/Models/Application.php:6)
+[stacktrace]
+#0 {main}
+"} 
+[2025-11-10 05:29:25] local.ERROR: Command "make:method" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"make:method\" is not defined.
+
+Did you mean one of these?
+    make:cache-table
+    make:cast
+    make:channel
+    make:class
+    make:command
+    make:component
+    make:config
+    make:controller
+    make:enum
+    make:event
+    make:exception
+    make:factory
+    make:interface
+    make:job
+    make:job-middleware
+    make:listener
+    make:mail
+    make:middleware
+    make:migration
+    make:model
+    make:notification
+    make:notifications-table
+    make:observer
+    make:policy
+    make:provider
+    make:queue-batches-table
+    make:queue-failed-table
+    make:queue-table
+    make:request
+    make:resource
+    make:rule
+    make:scope
+    make:seeder
+    make:session-table
+    make:test
+    make:trait
+    make:view at /srv/users/hyrxhzey/tbndphj-m2/vendor/symfony/console/Application.php:740)
+[stacktrace]
+#0 /srv/users/hyrxhzey/tbndphj-m2/vendor/symfony/console/Application.php(298): Symfony\\Component\\Console\\Application->find()
+#1 /srv/users/hyrxhzey/tbndphj-m2/vendor/symfony/console/Application.php(195): Symfony\\Component\\Console\\Application->doRun()
+#2 /srv/users/hyrxhzey/tbndphj-m2/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(197): Symfony\\Component\\Console\\Application->run()
+#3 /srv/users/hyrxhzey/tbndphj-m2/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate\\Foundation\\Console\\Kernel->handle()
+#4 /srv/users/hyrxhzey/tbndphj-m2/artisan(16): Illuminate\\Foundation\\Application->handleCommand()
+#5 {main}
+"} 
